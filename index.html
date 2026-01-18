@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="output.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+
+<body>
+    <header class="">
+        <nav class="flex justify-between items-center p-5 bg-white fixed top-0 left-0 z-10 w-full shadow-md">
+            <div class="flex items-center gap-5">
+                <i class="fa-solid fa-bars" id="menu"></i>
+                <h1 class="font-dancing text-2xl text-orange-400">Dashboard</h1>
+            </div>
+
+            <div class="flex justify- gap-20">
+                <a href=""><i class="fa-solid fa-envelope"></i> </a>
+
+                <a href=""><i class="fa-solid fa-bell"></i></a>
+                <a href=""><i class="fa-solid fa-address-book"></i></a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="mt-[64px]">
+
+        <div class="flex  justify-between ">
+            <aside class="w-[20%] p-5 flex flex-col gap-5 bg-black text-white min-h-[100vh] fixed left-0  "
+                id="menu_list">
+                <ul class="flex flex-col gap-5  cursor-pointer">
+                    <li class="hover:text-red-300"><i class="fa-solid fa-chart-simple"></i><span> <a
+                                href="index.html">Home</a></span></li>
+                   
+                    <li class="hover:text-red-300"><i class="fa-solid fa-chart-line"></i> <span> <a
+                                href="product.html">Products</a></span>
+                    </li>
+                    <li class="hover:text-red-300"><i class="fa-solid fa-list"></i> <span><a href="faq.html">FAQ</a></span></li>
+                    <li class="hover:text-red-300"><i class="fa-solid fa-file-waveform"></i> <span><a
+                                href="contact.html">Contact</a></span>
+                    </li>
+                   
+                </ul>
+
+
+
+
+            </aside>
+            <div class="ml-[20%]   flex flex-col items-start justify-between " id="hero">
+
+
+                <div class="min-h-[calc(100vh-64px)] p-5">
+                    <h1 class="text-2xl text-black font-bold">Profile</h1>
+                    <div class=" flex flex-col  gap-5 p-5 bg-white shadow-md mt-5">
+
+                        <ul class="flex gap-5 cursor-pointer">
+                            <li class="hover:text-orange-500">Overview</li>
+                            <li class="hover:text-orange-500">Setting</li>
+                            <li class="hover:text-orange-500">Change Password</li>
+                        </ul>
+                        <hr>
+                        <div class="flex flex-col gap-5">
+                            <h3>Overview Content</h3>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempora, omnis. Veritatis
+                                provident
+                                accusamus, expedita alias fugiat animi distinctio enim, suscipit mollitia tenetur, iusto
+                                rem
+                                laborum nostrum? Adipisci ut numquam autem?</p>
+                        </div>
+                    </div>
+
+
+                </div>
+                <div class="bg-gray-400 flex justify-between p-5 w-full">
+                    <p>@Right @2026</p>
+
+                    <div class="flex gap-5">
+                        <p>Privacy Policy</p>
+                        <p>Terms & condition</p>
+                    </div>
+                </div>
+
+
+            </div>
+
+        </div>
+
+
+
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
